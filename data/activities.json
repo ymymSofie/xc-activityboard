@@ -383,22 +383,6 @@
       "isLongTerm": false,
       "createdAt": "2026-12-03T04:00:38.540Z",
       "updatedAt": "2026-12-03T04:02:33.916Z"
-    },
-    {
-      "id": "act_mx7dt0w6_e3jb",
-      "name": "1",
-      "activityStartDate": "",
-      "activityEndDate": "",
-      "prizeStartDate": "",
-      "prizeEndDate": "",
-      "rules": "",
-      "entry": "",
-      "prizeMethod": "",
-      "prizes": "",
-      "remark": "",
-      "isLongTerm": false,
-      "createdAt": "2026-12-03T09:57:59.622Z",
-      "updatedAt": "2026-12-03T09:57:59.622Z"
     }
   ]
 }
