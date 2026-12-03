@@ -3,59 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>活动管理 - 后台</title>
+  <title>娲诲姩绠＄悊 - 鍚庡彴</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <% if (locals.synced) { %>
-  <div style="background:#E8F5E9;color:#2E7D32;text-align:center;padding:10px;font-size:0.9rem;">✅ 已同步到公网！稍等1-2分钟后生效</div>
+  <div style="background:#E8F5E9;color:#2E7D32;text-align:center;padding:10px;font-size:0.9rem;">鉁?宸插悓姝ュ埌鍏綉锛佺◢绛?-2鍒嗛挓鍚庣敓鏁?/div>
   <% } %>
   <div class="container">
     <div class="admin-header">
-      <h1>活动管理</h1>
+      <h1>娲诲姩绠＄悊</h1>
       <div style="display:flex; gap:8px;">
-        <a href="/admin/new" class="btn btn-primary">+ 新增活动</a>
-        <button class="btn btn-outline btn-sm" onclick="syncToGithub()" style="color:#2E7D32;border-color:#2E7D32;">⟳ 同步到公网</button>
-        <a href="/admin/change-password" class="btn btn-outline btn-sm">改密</a>
-        <a href="/admin/logout" class="btn btn-outline btn-sm">退出</a>
+        <a href="/admin/new" class="btn btn-primary">+ 鏂板娲诲姩</a>
+        <button class="btn btn-outline btn-sm" onclick="syncToGithub()" style="color:#2E7D32;border-color:#2E7D32;">鉄?鍚屾鍒板叕缃?/button>
+        <a href="/admin/change-password" class="btn btn-outline btn-sm">鏀瑰瘑</a>
+        <a href="/admin/logout" class="btn btn-outline btn-sm">閫€鍑?/a>
       </div>
     </div>
 
-    <!-- 搜索 + 筛选工具栏 -->
+    <!-- 鎼滅储 + 绛涢€夊伐鍏锋爮 -->
     <div class="admin-toolbar">
-      <input type="text" class="search-box" id="adminSearch" placeholder="搜索活动名称..." autocomplete="off">
+      <input type="text" class="search-box" id="adminSearch" placeholder="鎼滅储娲诲姩鍚嶇О..." autocomplete="off">
     </div>
 
     <div class="filter-bar" id="adminFilterBar">
-      <button class="filter-tag active" data-status="all">全部</button>
-      <button class="filter-tag" data-status="active">进行中</button>
-      <button class="filter-tag" data-status="upcoming">待开始</button>
-      <button class="filter-tag" data-status="prize">可兑奖</button>
-      <button class="filter-tag" data-status="ended">已结束</button>
+      <button class="filter-tag active" data-status="all">鍏ㄩ儴</button>
+      <button class="filter-tag" data-status="active">杩涜涓?/button>
+      <button class="filter-tag" data-status="upcoming">寰呭紑濮?/button>
+      <button class="filter-tag" data-status="prize">鍙厬濂?/button>
+      <button class="filter-tag" data-status="ended">宸茬粨鏉?/button>
     </div>
 
-    <!-- 活动表格 -->
+    <!-- 娲诲姩琛ㄦ牸 -->
     <div class="table-wrapper">
       <table class="admin-table" id="adminTable">
         <thead>
           <tr>
-            <th>活动名称</th>
-            <th>状态</th>
-            <th>活动时间</th>
-            <th>操作</th>
+            <th>娲诲姩鍚嶇О</th>
+            <th>鐘舵€?/th>
+            <th>娲诲姩鏃堕棿</th>
+            <th>鎿嶄綔</th>
           </tr>
         </thead>
         <tbody>
           <% activities.forEach(function(act) {
             let timeDisplay = '';
             if (act.isLongTerm) {
-              timeDisplay = '长期活动';
+              timeDisplay = '闀挎湡娲诲姩';
             } else {
-              // 格式化日期时间显示
+              // 鏍煎紡鍖栨棩鏈熸椂闂存樉绀?
               function fmtDateTime(str) {
                 if (!str) return '?';
                 if (str.includes('T')) {
-                  // 精确到时分: 2026-06-14T15:30 -> 06.14 15:30
+                  // 绮剧‘鍒版椂鍒? 2026-06-14T15:30 -> 06.14 15:30
                   var parts = str.split('T');
                   return parts[0].replace(/-/g, '.') + ' ' + parts[1];
                 }
@@ -65,15 +65,15 @@
             }
 
             let statusClass = '';
-            if (act._status === '进行中') statusClass = 'active-tag';
-            else if (act._status === '待开始') statusClass = 'upcoming-tag';
-            else if (act._status === '可兑奖') statusClass = 'prize-tag';
+            if (act._status === '杩涜涓?) statusClass = 'active-tag';
+            else if (act._status === '寰呭紑濮?) statusClass = 'upcoming-tag';
+            else if (act._status === '鍙厬濂?) statusClass = 'prize-tag';
             else statusClass = 'ended-tag';
 
             let dataStatus = '';
-            if (act._status === '进行中') dataStatus = 'active';
-            else if (act._status === '待开始') dataStatus = 'upcoming';
-            else if (act._status === '可兑奖') dataStatus = 'prize';
+            if (act._status === '杩涜涓?) dataStatus = 'active';
+            else if (act._status === '寰呭紑濮?) dataStatus = 'upcoming';
+            else if (act._status === '鍙厬濂?) dataStatus = 'prize';
             else dataStatus = 'ended';
           %>
           <tr class="admin-row" data-name="<%= act.name %>" data-status="<%= dataStatus %>">
@@ -81,9 +81,9 @@
             <td><span class="status-tag <%= statusClass %>"><%= act._status %></span></td>
             <td class="time-cell"><%= timeDisplay %></td>
             <td class="actions">
-              <a href="/admin/edit/<%= act.id %>" class="btn btn-outline btn-sm">编辑</a>
-              <button class="btn btn-outline btn-sm" onclick="copyActivity('<%= act.id %>')" style="color:#1976D2;border-color:#1976D2;">复制</button>
-              <button class="btn btn-danger btn-sm" onclick="deleteActivity('<%= act.id %>', '<%- act.name %>')">删除</button>
+              <a href="/admin/edit/<%= act.id %>" class="btn btn-outline btn-sm">缂栬緫</a>
+              <button class="btn btn-outline btn-sm" onclick="copyActivity('<%= act.id %>')" style="color:#1976D2;border-color:#1976D2;">澶嶅埗</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteActivity('<%= act.id %>', '<%- act.name %>')">鍒犻櫎</button>
             </td>
           </tr>
           <% }); %>
@@ -93,20 +93,20 @@
 
     <% if (activities.length === 0) { %>
     <div style="text-align:center; padding:40px 0; color:#999;">
-      <p>暂无活动，点击上方按钮新增</p>
+      <p>鏆傛棤娲诲姩锛岀偣鍑讳笂鏂规寜閽柊澧?/p>
     </div>
     <% } %>
 
     <div style="margin-top: 16px; text-align: center;">
-      <a href="/" target="_blank" class="btn btn-outline btn-sm">预览前台 →</a>
+      <a href="/" target="_blank" class="btn btn-outline btn-sm">棰勮鍓嶅彴 鈫?/a>
     </div>
   </div>
 
   <script>
     function syncToGithub() {
-      if (!confirm('确定要同步活动数据到公网吗？\n\n公网地址: https://sierragao.github.io/xc-activityboard/')) return;
+      if (!confirm('纭畾瑕佸悓姝ユ椿鍔ㄦ暟鎹埌鍏綉鍚楋紵\n\n鍏綉鍦板潃: https://ymymSofie.github.io/xc-activityboard/')) return;
       var btn = event.target;
-      btn.textContent = '⟳ 同步中...';
+      btn.textContent = '鉄?鍚屾涓?..';
       btn.disabled = true;
       var form = document.createElement('form');
       form.method = 'POST';
@@ -115,7 +115,7 @@
       form.submit();
     }
 
-    // 后台搜索 + 筛选
+    // 鍚庡彴鎼滅储 + 绛涢€?
     let adminKeyword = '';
     let adminFilter = 'all';
 
@@ -145,7 +145,7 @@
     });
 
     function copyActivity(id) {
-      if (confirm('确定要复制该活动吗？')) {
+      if (confirm('纭畾瑕佸鍒惰娲诲姩鍚楋紵')) {
         var form = document.createElement('form');
         form.method = 'POST';
         form.action = '/admin/copy/' + id;
@@ -155,7 +155,7 @@
     }
 
     function deleteActivity(id, name) {
-      if (confirm('确定要删除活动「' + name + '」吗？\n\n此操作不可恢复。')) {
+      if (confirm('纭畾瑕佸垹闄ゆ椿鍔ㄣ€? + name + '銆嶅悧锛焅n\n姝ゆ搷浣滀笉鍙仮澶嶃€?)) {
         var form = document.createElement('form');
         form.method = 'POST';
         form.action = '/admin/delete/' + id;
