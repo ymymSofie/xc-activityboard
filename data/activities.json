@@ -383,6 +383,22 @@
       "isLongTerm": false,
       "createdAt": "2026-12-03T04:00:38.540Z",
       "updatedAt": "2026-12-03T10:13:07.502Z"
+    },
+    {
+      "id": "act_mx8vy8t9_alfi",
+      "name": "12月社群日活动",
+      "activityStartDate": "2026-12-06T12:00",
+      "activityEndDate": "2026-12-07T19:00",
+      "prizeStartDate": "2026-12-07T15:00",
+      "prizeEndDate": "2026-12-07T19:00",
+      "rules": "<div>12月社群日二次元热梗问答，赢景品手办</div><div>💡活动规则：随机抽取10题进行作答，每题10分，答对6题及以上（≥60分）即可参与抽奖~</div><div>⏰时间安排如下</div><div>活动时间：12.6-12.7中午12：00</div><div>开奖时间：12.7下午15：00</div><div>兑奖时间：开奖起至12.7下午19:00（逾期视为放弃）</div>",
+      "entry": "<span style=\"font-size: 15.2px;\">👉🏻答题通道：</span><a href=\"https://s.qun100.com/link/anvm0fO4vPb/#\" target=\"_blank\">https://s.qun100.com/link/anvm0fO4vPb/#</a><span style=\"font-size: 15.2px;\">（每次作答限时5分钟，每人限答两次）</span>",
+      "prizeMethod": "私聊群管理员小鹿",
+      "prizes": "<div><span style=\"font-size: 0.95rem;\">🎁奖池：</span></div><div><div>✅一等奖：景品手办*1</div><div>✅二等奖：299-30优惠券*5</div><div>✅三等奖：199-20优惠券*10</div><div><br style=\"font-size: 15.2px;\"></div></div>",
+      "remark": "",
+      "isLongTerm": false,
+      "createdAt": "2026-12-04T11:13:42.429Z",
+      "updatedAt": "2026-12-04T11:13:42.429Z"
     }
   ]
 }

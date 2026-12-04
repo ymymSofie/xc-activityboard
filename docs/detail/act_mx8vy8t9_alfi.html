@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12月社群日活动 - 抖B社群活动公告栏</title>
+  <link rel="stylesheet" href="/xc-activityboard/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <h1 class="site-title">抖B社群活动公告栏</h1>
+    </header>
+
+    <main>
+
+      <div class="detail-section">
+        <div class="detail-title">12月社群日活动 <span class="status-tag upcoming-tag" data-start="2026-12-06T12:00" data-end="2026-12-07T19:00" data-prize-start="2026-12-07T15:00" data-prize-end="2026-12-07T19:00" data-longterm="0" style="margin-left:8px;vertical-align:middle;">待开始</span></div>
+      </div>
+      <div class="detail-section">
+        <div class="detail-item">
+          <div class="detail-label">活动时间</div>
+          <div class="detail-content">2026.12.06 12:00 - 2026.12.07 19:00</div>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="detail-item">
+          <div class="detail-label">活动规则</div>
+          <div class="detail-content"><div>12月社群日二次元热梗问答，赢景品手办</div><div>💡活动规则：随机抽取10题进行作答，每题10分，答对6题及以上（≥60分）即可参与抽奖~</div><div>⏰时间安排如下</div><div>活动时间：12.6-12.7中午12：00</div><div>开奖时间：12.7下午15：00</div><div>兑奖时间：开奖起至12.7下午19:00（逾期视为放弃）</div></div>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="detail-item">
+          <div class="detail-label">活动入口</div>
+          <div class="detail-content"><span style="font-size: 15.2px;">👉🏻答题通道：</span><a href="https://s.qun100.com/link/anvm0fO4vPb/#" target="_blank">https://s.qun100.com/link/anvm0fO4vPb/#</a><span style="font-size: 15.2px;">（每次作答限时5分钟，每人限答两次）</span></div>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="detail-item">
+          <div class="detail-label">兑奖时间</div>
+          <div class="detail-content">2026.12.07 15:00 - 2026.12.07 19:00</div>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="detail-item">
+          <div class="detail-label">兑奖方式</div>
+          <div class="detail-content">私聊群管理员小鹿</div>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="detail-item">
+          <div class="detail-label">活动奖品</div>
+          <div class="detail-content"><div><span style="font-size: 0.95rem;">🎁奖池：</span></div><div><div>✅一等奖：景品手办*1</div><div>✅二等奖：299-30优惠券*5</div><div>✅三等奖：199-20优惠券*10</div><div><br style="font-size: 15.2px;"></div></div></div>
+        </div>
+      </div>
+      <a href="/xc-activityboard/" class="back-link">← 返回首页</a>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 抖B社群活动公告栏</p>
+    </footer>
+  </div>
+
+  <div id="lightbox" class="lightbox-overlay" style="display:none;" onclick="if(event.target===this)this.style.display='none'">
+    <button class="lightbox-close" onclick="document.getElementById('lightbox').style.display='none'">&times;</button>
+    <img id="lightboxImg" src="" alt="查看原图">
+    <div class="lightbox-hint">长按或右键可保存图片</div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      document.addEventListener('click', function(e) {
+        var t = e.target;
+        if (t.tagName === 'IMG') {
+          var p = t.parentElement, ok = false;
+          while (p) { if (p.classList && p.classList.contains('detail-content')) { ok = true; break; } p = p.parentElement; }
+          if (ok) { e.preventDefault(); document.getElementById('lightboxImg').src = t.src; document.getElementById('lightbox').style.display = 'flex'; }
+        }
+      });
+    });
+  </script>
+  <script src="/xc-activityboard/js/main.js"></script>
+</body>
+</html>
