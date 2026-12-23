@@ -370,19 +370,19 @@
     },
     {
       "id": "act_mx711guk_yvwv",
-      "name": "抖bの你打卡了吗（第十四期）",
-      "activityStartDate": "2026-11-18T15:30",
-      "activityEndDate": "2026-12-18T23:59",
-      "prizeStartDate": "2026-12-21T14:00",
-      "prizeEndDate": "2026-12-23T18:00",
+      "name": "抖bの你打卡了吗（第十五期）",
+      "activityStartDate": "2027-01-01T00:00",
+      "activityEndDate": "2027-01-31T23:59",
+      "prizeStartDate": "2027-02-01T00:00",
+      "prizeEndDate": "2027-02-03T18:00",
       "rules": "<span style=\"font-size: 15.2px;\">一个月内签到满10次即获得抽奖资格，</span>签到结束后会在抖b私域社群通过随机抽签小程序开奖。",
-      "entry": "<a href=\"https://m.xiaoqiandao.com/detail?cid=6afd5f772c54b4956476e9cf\" target=\"_blank\">https://m.xiaoqiandao.com/detail?cid=6afd5f772c54b4956476e9cf</a><a href=\"https://www.wenjuan.com/s/UZBZJvefDJP/#\" target=\"_blank\" style=\"font-size: 15.2px;\">/#</a>",
+      "entry": "<br>",
       "prizeMethod": "Step1：添加抖b社群管理员为好友<div>Step2：带签到截图私聊管理员兑奖</div>",
-      "prizes": "<div><b>🎁活动奖品：</b></div><div><b>1.满签奖励：在签到次数达30天的小伙伴中，抽取1人送景品手办 *1</b></div><div><b>2.一等奖：在签到天数≥26天的小伙伴中，抽取2人送指定fufu*1</b></div><div><b>3.二等奖：在签到天数≥20天的小伙伴中，抽取5人送599-60满减券*1</b></div><div><b>3.三等奖：在签到天数≥10天的小伙伴中，抽取8人送399-40满减券*1</b></div><div><b>（签到次数多的大佬可以重复参与其他奖项的抽取，例如满签的大佬可以同时参与满签/一/二/三等奖的抽取）</b></div><div><b>【新增！！！自本月起，连续打卡满25天的小伙伴额外增加</b><span style=\"font-size: 0.95rem;\">「满200-25 元优惠券」保底奖励！参与必中奖！】（ps：保底奖励与抽奖奖品不可兼得，以中奖情形为主~）</span></div><div><br></div>",
+      "prizes": "<div><b>🎁活动奖品：</b></div><div><b>1.满签奖励：在签到次数达30天的小伙伴中，抽取1人送景品手办 *1</b></div><div><b>2.一等奖：在签到天数≥26天的小伙伴中，抽取2人送指定fufu*1</b></div><div><b>3.二等奖：在签到天数≥20天的小伙伴中，抽取5人送599-60满减券*1</b></div><div><b>3.三等奖：在签到天数≥10天的小伙伴中，抽取8人送399-40满减券*1</b></div><div><b>（签到次数多的大佬可以重复参与其他奖项的抽取，例如满签的大佬可以同时参与满签/一/二/三等奖的抽取）</b></div><div><b>【连续打卡满25天的小伙伴额外增加</b><span style=\"font-size: 0.95rem;\">「满200-25 元优惠券」保底奖励！参与必中奖！】（ps：保底奖励与抽奖奖品不可兼得，以中奖情形为主~）</span></div><div><br></div>",
       "remark": "<br>",
       "isLongTerm": false,
       "createdAt": "2026-12-03T04:00:38.540Z",
-      "updatedAt": "2026-12-03T10:13:07.502Z"
+      "updatedAt": "2026-12-23T10:33:15.722Z"
     },
     {
       "id": "act_mx8vy8t9_alfi",
@@ -399,6 +399,38 @@
       "isLongTerm": false,
       "createdAt": "2026-12-04T11:13:42.429Z",
       "updatedAt": "2026-12-04T11:13:42.429Z"
+    },
+    {
+      "id": "act_mxzzt4pm_bix8",
+      "name": "抖bの你打卡了吗（第十四期）（副本）",
+      "activityStartDate": "2026-11-18T15:30",
+      "activityEndDate": "2026-12-18T23:59",
+      "prizeStartDate": "2026-12-21T14:00",
+      "prizeEndDate": "2026-12-23T18:00",
+      "rules": "<span style=\"font-size: 15.2px;\">一个月内签到满10次即获得抽奖资格，</span>签到结束后会在抖b私域社群通过随机抽签小程序开奖。",
+      "entry": "<a href=\"https://m.xiaoqiandao.com/detail?cid=6afd5f772c54b4956476e9cf\" target=\"_blank\">https://m.xiaoqiandao.com/detail?cid=6afd5f772c54b4956476e9cf</a><a href=\"https://www.wenjuan.com/s/UZBZJvefDJP/#\" target=\"_blank\" style=\"font-size: 15.2px;\">/#</a>",
+      "prizeMethod": "Step1：添加抖b社群管理员为好友<div>Step2：带签到截图私聊管理员兑奖</div>",
+      "prizes": "<div><b>🎁活动奖品：</b></div><div><b>1.满签奖励：在签到次数达30天的小伙伴中，抽取1人送景品手办 *1</b></div><div><b>2.一等奖：在签到天数≥26天的小伙伴中，抽取2人送指定fufu*1</b></div><div><b>3.二等奖：在签到天数≥20天的小伙伴中，抽取5人送599-60满减券*1</b></div><div><b>3.三等奖：在签到天数≥10天的小伙伴中，抽取8人送399-40满减券*1</b></div><div><b>（签到次数多的大佬可以重复参与其他奖项的抽取，例如满签的大佬可以同时参与满签/一/二/三等奖的抽取）</b></div><div><b>【新增！！！自本月起，连续打卡满25天的小伙伴额外增加</b><span style=\"font-size: 0.95rem;\">「满200-25 元优惠券」保底奖励！参与必中奖！】（ps：保底奖励与抽奖奖品不可兼得，以中奖情形为主~）</span></div><div><br></div>",
+      "remark": "<br>",
+      "isLongTerm": false,
+      "createdAt": "2026-12-23T10:31:29.050Z",
+      "updatedAt": "2026-12-23T10:31:29.050Z"
+    },
+    {
+      "id": "act_my001tvi_ug0x",
+      "name": "2026 圣诞限定活动｜现货抽奖 + 七日签到",
+      "activityStartDate": "2026-12-22T12:00",
+      "activityEndDate": "2026-12-28T23:59",
+      "prizeStartDate": "2026-12-29T10:00",
+      "prizeEndDate": "2026-12-31T19:00",
+      "rules": "<div><div>🎅活动1️⃣：现货消费抽奖</div><div>参与方式：活动期间下单店内现货商品（一定是现货哟，不然小鹿会把你踢掉~），且实付金额满 300 元，即可填写问卷参与抽奖。</div><div><br></div><div>🎅活动2️⃣：圣诞七日签到抽奖</div><div>参与方式：活动期间，每日在群内指定签到入口完成打卡。</div></div>",
+      "entry": "<div><br></div><div>🔗&nbsp;<span style=\"font-size: 15.2px;\">现货消费抽奖</span><span style=\"font-size: 0.95rem;\">报名问卷：<a href=\"https://www.wenjuan.com/s/nuuIN3f/#\" target=\"_blank\">https://www.wenjuan.com/s/nuuIN3f/#</a>；</span></div><div><br></div><div>🔗&nbsp;<span style=\"font-size: 15.2px;\">圣诞七日签到抽奖</span><span style=\"font-size: 0.95rem;\">直达：<a href=\"https://m.xiaoqiandao.com/detail?cid=6b23bce5737eaca3df92d549#\" target=\"_blank\">https://m.xiaoqiandao.com/detail?cid=6b23bce5737eaca3df92d549#</a></span></div><div><br></div>",
+      "prizeMethod": "联系私域群管理员小鹿领取",
+      "prizes": "<div>🎅活动1️⃣：现货消费抽奖</div><div>🎁 奖品设置：</div><div>一等奖：景品，1 名</div><div>二等奖：满 599‑60 券，5 名</div><div>三等奖：满 399‑40 券，10 名</div><div>好评奖（不限量）：确认收货并完成图文好评，送满 199‑20 券</div><div><br></div><div>——————————</div><div>🎅活动2️⃣：圣诞七日签到抽奖</div><div>🎁 签到奖励：</div><div>签到满 7 天：满499‑50 券，3 名</div><div>签到满 5 天：满299‑30 券，8 名</div><div>签到满 3 天：满199‑20 券，20 名</div><div>特别奖：连续签到 ≥ 5 天，景品，1 名</div>",
+      "remark": "<span class=\"img-resize-container\" contenteditable=\"false\"><img src=\"/uploads/my007tgp_c1yu.png\"><span class=\"rsz-handle nw\"></span><span class=\"rsz-handle ne\"></span><span class=\"rsz-handle sw\"></span><span class=\"rsz-handle se\"></span><span class=\"rsz-handle n\"></span><span class=\"rsz-handle s\"></span><span class=\"rsz-handle e\"></span><span class=\"rsz-handle w\"></span></span><br><br>",
+      "isLongTerm": false,
+      "createdAt": "2026-12-23T10:38:14.910Z",
+      "updatedAt": "2026-12-23T10:43:01.240Z"
     }
   ]
 }
