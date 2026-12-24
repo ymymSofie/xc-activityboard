@@ -447,6 +447,22 @@
       "isLongTerm": true,
       "createdAt": "2026-12-24T08:22:30.707Z",
       "updatedAt": "2026-12-24T08:22:53.645Z"
+    },
+    {
+      "id": "act_my1atk91_j1bk",
+      "name": "2026年12月消费满千奖",
+      "activityStartDate": "2026-12-31T10:30",
+      "activityEndDate": "2027-01-04T11:00",
+      "prizeStartDate": "2027-01-04T15:00",
+      "prizeEndDate": "2027-01-06T19:00",
+      "rules": "<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Segoe UI Emoji&quot;,sans-serif;\r\nmso-bidi-font-family:&quot;Segoe UI Emoji&quot;\">✨</span>股东们好！<span lang=\"EN-US\">2026</span>年<span lang=\"EN-US\">12</span>月的消费满千奖来啦！<span lang=\"EN-US\"><o:p></o:p></span></p>\r\n\r\n<p class=\"MsoNormal\">全新玩法 更多奖品！接头暗号就在问卷中别忘了进群！<span lang=\"EN-US\"><o:p></o:p></span></p>\r\n\r\n<p class=\"MsoNormal\"><span lang=\"EN-US\">60</span>秒填表参与，手办毛绒等你抱走<span lang=\"EN-US\">~</span></p><p class=\"MsoNormal\"><span style=\"font-size: 15.2px;\">🎯<b>1. 12月消费满1000元，填写问卷将自动升级为【社群V2会员】，解锁额外月度积分玩法！</b></span></p><p class=\"MsoNormal\"><b>🎯2. 问卷截止后，从满足条件（5月消费满1000元）的小伙伴中抽取1人送上景品手办！</b></p>",
+      "entry": "<br>",
+      "prizeMethod": "<div>1.扫描下方二维码加入抖b私域小窝</div><div><span style=\"font-size: 0.95rem;\">2.添加群管理员“小鹿”</span></div><div><span style=\"font-size: 0.95rem;\">3.告知活动、奖项，提供中奖截图，即可等待奖品发放（3个工作日内完成发放）~</span></div>",
+      "prizes": "<div><br></div><br>",
+      "remark": "<br>",
+      "isLongTerm": false,
+      "createdAt": "2026-12-24T08:27:31.141Z",
+      "updatedAt": "2026-12-24T08:29:32.231Z"
     }
   ]
 }
