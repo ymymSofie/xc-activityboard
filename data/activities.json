@@ -431,6 +431,22 @@
       "isLongTerm": false,
       "createdAt": "2026-12-23T10:38:14.910Z",
       "updatedAt": "2026-12-23T10:43:01.240Z"
+    },
+    {
+      "id": "act_my1an4fn_fw3y",
+      "name": "每周五限量周末券",
+      "activityStartDate": "2026-12-01T16:22",
+      "activityEndDate": "",
+      "prizeStartDate": "",
+      "prizeEndDate": "",
+      "rules": "199-20",
+      "entry": "",
+      "prizeMethod": "",
+      "prizes": "",
+      "remark": "",
+      "isLongTerm": true,
+      "createdAt": "2026-12-24T08:22:30.707Z",
+      "updatedAt": "2026-12-24T08:22:53.645Z"
     }
   ]
 }
